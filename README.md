@@ -53,18 +53,4 @@ Strength
 
 Strong
 
-📚 What I Learned
 
-* Python functions
-* Importing modules
-* Regular expressions
-* Input validation
-* Security concepts
-* Password best practices
-
-🔮 Future Improvements
-
-* Add password entropy calculations
-* Add graphical interface
-* Add breach database checking
-* Create a web version
